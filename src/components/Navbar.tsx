@@ -28,7 +28,7 @@ export default function Navbar() {
 
   return (
     <header className="navbar">
-      {/* BRAND */}
+      {/* BRAND / LOGO */}
       <a
         href="#home"
         className="navbar-brand"
@@ -38,7 +38,7 @@ export default function Navbar() {
         }}
       >
         <img
-          src="/images/LOGO.png"
+          src={`${import.meta.env.BASE_URL}images/LOGO.png`}
           alt="Shane Diola Portfolio Logo"
           className="navbar-logo"
         />

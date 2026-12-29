@@ -17,6 +17,8 @@ import {
   Heart,
 } from "lucide-react";
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 const specialties = [
   {
     icon: Code2,
@@ -124,7 +126,7 @@ const projects = [
       "GitHub",
       "Vercel",
     ],
-    image: "/images/planmate.png",
+    image: `${BASE_URL}images/planmate.png`,
     link: "https://github.com/Shane-Diola/PlanMate",
   },
   {
@@ -141,7 +143,7 @@ const projects = [
       "TensorFlow Lite",
       "Android Studio",
     ],
-    image: "/images/maizenex.png",
+    image: `${BASE_URL}images/maizenex.png`,
     link: "",
   },
   {
@@ -163,7 +165,7 @@ const projects = [
       "GitHub",
       "Render",
     ],
-    image: "/images/jod-builders.png",
+    image: `${BASE_URL}images/jod-builders.png`,
     link: "https://github.com/Shane-Diola/JOD-Builders",
   },
   {
@@ -172,7 +174,7 @@ const projects = [
     description:
       "A product webpage for AirPods, highlighting its sleek design, features, and specifications through a responsive layout and modern UI design.",
     technologies: ["HTML", "CSS", "JavaScript"],
-    image: "/images/Airpods.png",
+    image: `${BASE_URL}images/Airpods.png`,
     link: "https://shane-diola.github.io/product/",
   },
   {
@@ -181,7 +183,7 @@ const projects = [
     description:
       "A webpage about Canada's culture, landmarks, and natural beauty, featuring responsive layouts and engaging visuals.",
     technologies: ["HTML", "CSS", "JavaScript"],
-    image: "/images/Canada.png",
+    image: `${BASE_URL}images/Canada.png`,
     link: "https://shane-diola.github.io/country/",
   },
   {
@@ -190,7 +192,7 @@ const projects = [
     description:
       "A gallery showcasing twelve places I have visited through images and a responsive design.",
     technologies: ["HTML", "CSS", "JavaScript"],
-    image: "/images/Gallery.png",
+    image: `${BASE_URL}images/Gallery.png`,
     link: "https://shane-diola.github.io/gallery/",
   },
   {
@@ -199,7 +201,7 @@ const projects = [
     description:
       "A dynamic webpage featuring Dragon Ball characters, images, and character details in a user-friendly gallery.",
     technologies: ["HTML", "CSS", "JavaScript", "REST API"],
-    image: "/images/DB.png",
+    image: `${BASE_URL}images/DB.png`,
     link: "https://shane-diola.github.io/dbapi/",
   },
 ];
@@ -275,7 +277,7 @@ export default function App() {
 
             <div className="hero-photo">
               <img
-                src="/images/profile.webp"
+                src={`${BASE_URL}images/profile.webp`}
                 alt="Shane Bobadilla Diola"
                 className="profile-photo"
               />
@@ -490,7 +492,7 @@ export default function App() {
               <h3>Seminar on AI and ML</h3>
 
               <a
-                href="/images/Certificate%20for%20Seminar%20on%20AI%20and%20ML.pdf"
+                href={`${BASE_URL}images/Certificate%20for%20Seminar%20on%20AI%20and%20ML.pdf`}
                 target="_blank"
                 rel="noreferrer"
                 className="certificate-link"
@@ -514,7 +516,7 @@ export default function App() {
               </p>
 
               <a
-                href="/resume.pdf"
+                href={`${BASE_URL}resume.pdf`}
                 download
                 className="button-primary"
               >
@@ -549,7 +551,7 @@ export default function App() {
             <a
               href="https://github.com/Shane-Diola"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label="GitHub"
             >
               <Github />
