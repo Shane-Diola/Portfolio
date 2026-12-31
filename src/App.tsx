@@ -144,7 +144,7 @@ const projects = [
       "Android Studio",
     ],
     image: `${BASE_URL}images/maizenex.png`,
-    link: "",
+    link: "https://maizenex.vercel.app/?fbclid=IwY2xjawWfV_tleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1e0yjnfbXdKzBT85_tS-hYSYLm_lJKShZw3Ti-ZzmpNigxsY1HL2GRnbFX3_aem_0vkeFUlI_Cu5DI_CevVdWw",
   },
   {
     name: "JOD Builders",
