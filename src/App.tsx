@@ -516,10 +516,12 @@ export default function App() {
               </p>
 
               <a
-                href={`${BASE_URL}api/download-resume`}
-                className="button-primary"
+                href={`${BASE_URL}resume.pdf`}
+                download="Shane_Diola_Resume.pdf"
+                className="resume-download-btn"
               >
-                Download My Resume <Download size={17} />
+                <Download size={18} />
+                <span>Download Resume</span>
               </a>
             </div>
 

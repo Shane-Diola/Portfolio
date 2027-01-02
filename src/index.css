@@ -417,6 +417,51 @@ section {
   margin-top: 10px;
 }
 
+.resume-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 24px;
+
+  background: #51465a;
+  color: #fffdf8;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  border: 1px solid #51465a;
+  border-radius: 10px;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.resume-download-btn:hover {
+  background: #766483;
+  border-color: #766483;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(81, 70, 90, 0.18);
+}
+
+.resume-download-btn:active {
+  transform: translateY(0);
+}
+
+.resume-download-btn svg {
+  transition: transform 0.25s ease;
+}
+
+.resume-download-btn:hover svg {
+  transform: translateY(2px);
+}
+
+.resume-download-btn:focus-visible {
+  outline: 3px solid #c9b5d8;
+  outline-offset: 4px;
+}
+
 .section-heading > p {
   color: var(--muted);
   font-size: 13px;
