@@ -516,8 +516,8 @@ export default function App() {
               </p>
 
               <a
-                href={`${BASE_URL}resume.pdf.pdf`}
-                download
+                href={`${BASE_URL}resume.pdf`}
+                download="Shane_Diola_Resume.pdf"
                 className="button-primary"
               >
                 Download My Resume <Download size={17} />
